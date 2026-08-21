@@ -1,137 +1,100 @@
-👋 Hey, I’m João Peixoto
+<div align="center">
 
-💻 Junior Software Developer | Backend / Full Stack
+# 👋 Hey, I'm João Peixoto
+
+### 💻 Junior Software Developer | Backend / Full Stack
 
 🇵🇹 Portugal · 🎓 Computer Engineering · 🚀 Building things and learning every day
 
-I’m a Junior Software Developer focused on Backend & Full Stack Development.
+<img align="right" alt="Naruto coding" width="300" src="https://media.giphy.com/media/13HgwGsXF0aiGY/giphy.gif">
 
-I enjoy building real applications, working with APIs and databases, and learning how different pieces of a software system fit together.
+## 👨‍💻 About Me
 
-Currently focusing on Java, Spring Boot, React and software engineering fundamentals.
+I'm a **Junior Software Developer** from Portugal, focused on **Backend & Full Stack Development**.
 
-⸻
+I enjoy building real applications, working with APIs and databases, and understanding how different parts of a software system work together.
 
-🧑‍💻 About Me
+Currently focusing on:
 
-public class JoaoPeixoto {
-    String role = "Junior Software Developer";
-    String focus = "Backend / Full Stack";
-    String location = "Portugal";
-    String[] mainStack = {
-        "Java",
-        "Spring Boot",
-        "React",
-        "TypeScript",
-        "PostgreSQL",
-        "Docker"
-    };
-    String currentlyLearning =
-        "Backend Development + Software Engineering";
-    String mindset =
-        "Build. Break. Learn. Improve. Repeat.";
-}
+- ☕ Java & Spring Boot
+- ⚛️ React & TypeScript
+- 🗄️ PostgreSQL & SQL
+- 🐳 Docker
+- ☁️ Azure
+- 🧠 Software Architecture
 
-⸻
+> Build. Break. Learn. Improve. Repeat.
 
-⚡ Tech Stack
+<br clear="right"/>
 
-Backend
+---
 
-Frontend
+## ⚡ Tech Stack
 
-Databases
+### Backend
 
-Tools & Cloud
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
+![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
 
-⸻
+### Frontend
 
-🚀 Featured Project
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
 
-🏋️ FitTrack
+### Databases
 
-Full Stack Gym Training Management Platform
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-00000F?style=for-the-badge&logo=mysql&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-4EA94B?style=for-the-badge&logo=mongodb&logoColor=white)
+![Oracle](https://img.shields.io/badge/Oracle-F80000?style=for-the-badge&logo=oracle&logoColor=white)
 
-A full-stack application I’m building to manage workouts, exercises, training plans and user progress.
+### Tools & Cloud
 
-Stack
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![Azure](https://img.shields.io/badge/Microsoft_Azure-0089D6?style=for-the-badge&logo=microsoftazure&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 
-Java 21 · Spring Boot · Spring Security · JWT · PostgreSQL · React · TypeScript · Docker
+---
 
-What I’m building
+# 🚀 Featured Project
 
-* 🔐 Authentication & JWT
-* 👤 User management
-* 🏋️ Exercise management
-* 📋 Training plans
-* 📈 Training records
-* 📊 Dashboard
-* 🔌 REST API
-* 📚 Swagger / OpenAPI
-* 🐳 Docker
+## 🏋️ FitTrack
 
-Building FitTrack to go beyond tutorials and understand how a real full-stack application is designed.
+### Full Stack Gym Training Management Platform
 
-⸻
+FitTrack is a full-stack application I'm building to manage workouts, exercises, training plans and user progress.
 
-🌱 Currently Learning
+### 🛠️ Stack
 
+`Java 21` · `Spring Boot` · `Spring Security` · `JWT` · `PostgreSQL` · `React` · `TypeScript` · `Docker`
+
+### 🔥 What I'm building
+
+- 🔐 Authentication & JWT
+- 👤 User management
+- 🏋️ Exercise management
+- 📋 Training plans
+- 📈 Training records
+- 📊 Dashboard
+- 🔌 REST API
+- 📚 Swagger / OpenAPI
+- 🐳 Docker
+
+> Building FitTrack to go beyond tutorials and understand how a real full-stack application is designed.
+
+---
+
+# 🌱 Currently Learning
+
+```text
 Java & Spring Boot       ███████████████████░
-Backend Architecture     ████████████████░░░░
+Backend Development      ████████████████░░░░
 React & TypeScript       ███████████████░░░░░
 Docker                   ████████████░░░░░░░░
-Cloud / Azure            ██████████░░░░░░░░░░
+Azure                    ██████████░░░░░░░░░░
 System Design            ████████░░░░░░░░░░░░
-
-These are not skill percentages — just a visual representation of what I’m currently focusing on.
-
-⸻
-
-📊 GitHub Stats
-
-<div align="center">
-<img height="180em" src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=tokyonight&hide_border=true&count_private=true"/>
-<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=tokyonight&hide_border=true"/>
-</div>
-
-⸻
-
-🐍 Contribution Snake
-
-<div align="center">
-</div>
-
-⸻
-
-📈 Contribution Activity
-
-<div align="center">
-</div>
-
-⸻
-
-🎯 2026 Goals
-
-* 🚀 Finish and deploy FitTrack
-* ☕ Improve Java & Spring Boot
-* ⚛️ Become stronger with React & TypeScript
-* 🐳 Improve Docker & DevOps skills
-* ☁️ Learn more about Azure
-* 🧠 Study software architecture & system design
-* 💼 Grow into a strong Backend / Full Stack Developer
-
-⸻
-
-📫 Let’s Connect
-
-<div align="center">
-</div>
-
-⸻
-
-<div align="center">
-
-💻 Code. Learn. Build. Repeat.
-
-<img src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" width="400">
-</div>
